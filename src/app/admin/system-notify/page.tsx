@@ -6,6 +6,7 @@ import { Toggle } from "@/components/ui/Toggle";
 import { supabase } from "@/lib/supabase";
 import type { SystemNotificationRow } from "@/types/database";
 import { useAdminPageHeader } from "@/context/admin-page-header-context";
+import { ScheduledNotificationManager } from "./components/scheduled-notification-manager";
 
 export default function SystemNotifyPage() {
   const { setTitle, setHeaderRight } = useAdminPageHeader();
@@ -109,10 +110,11 @@ export default function SystemNotifyPage() {
 
   return (
     <div className="flex h-full min-h-0 flex-col space-y-4">
-      <div className="flex-1 min-h-0 overflow-y-auto">
-        <p className="text-xs text-text-muted text-center py-8">
-          点击「发布通知」向全体已通过成员广播站内通知
+      <div className="flex-1 min-h-0 space-y-4 overflow-y-auto pb-4">
+        <p className="text-center text-xs text-text-muted">
+          点击右上角「发布通知」立即向全体已通过成员广播站内通知
         </p>
+        <ScheduledNotificationManager />
       </div>
 
       {/* 发布/历史通知 Modal */}

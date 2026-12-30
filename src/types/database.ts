@@ -30,6 +30,7 @@ export type AttendanceChangeRequestRow =
 export type NotificationRow = PublicSchema["Tables"]["notifications"]["Row"];
 export type FeedbackRow = PublicSchema["Tables"]["feedback"]["Row"];
 export type SystemNotificationRow = PublicSchema["Tables"]["system_notifications"]["Row"];
+export type ScheduledNotificationRow = PublicSchema["Tables"]["scheduled_notifications"]["Row"];
 export type SectionRow = PublicSchema["Tables"]["sections"]["Row"];
 export type SectionGroupMemberRow = PublicSchema["Tables"]["section_group_members"]["Row"];
 export type SectionLeaderRow = PublicSchema["Tables"]["section_leaders"]["Row"];

@@ -33,6 +33,7 @@
     "date-fns": "^4.4.0",
     "jszip": "^3.10.2",
     "lucide-react": "^1.48.0",
+    "lunar-typescript": "1.8.8",
     "next": "16.3.6",
     "nodemailer": "^10.0.10",
     "pdf-lib": "^1.17.1",

@@ -61,6 +61,8 @@ function roster(
     join_date: null,
     leadership_position: null,
     phone_number: null,
+    flowers_count: null,
+    likes_count: null,
   };
 }
 

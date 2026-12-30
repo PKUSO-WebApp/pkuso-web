@@ -102,10 +102,18 @@ export function useProfiles(filter?: ProfileFilter, client: typeof defaultClient
       return;
     }
 
+    // profiles_roster 是视图（无 session_token 等敏感列、且全列可空），与 ProfileRow 不再充分重叠：
+    // 直接断言会报 TS2352，故经 unknown 收口——沿用上方注释的「保持调用方类型不变」。
     if (userId) {
-      setData(Array.isArray(rows) ? (rows as ProfileRow[]) : rows ? [rows as ProfileRow] : []);
+      setData(
+        Array.isArray(rows)
+          ? (rows as unknown as ProfileRow[])
+          : rows
+            ? [rows as unknown as ProfileRow]
+            : [],
+      );
     } else {
-      setData((rows as ProfileRow[]) ?? []);
+      setData((rows as unknown as ProfileRow[]) ?? []);
     }
   }, [client, status, ids, userId, hasExplicitUndefinedUserId]);
 

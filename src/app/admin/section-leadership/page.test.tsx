@@ -66,6 +66,8 @@ const h = vi.hoisted(() => {
       join_date: null,
       leadership_position: null,
       phone_number: null,
+      flowers_count: null,
+      likes_count: null,
     },
     {
       id: "u2",
@@ -89,6 +91,8 @@ const h = vi.hoisted(() => {
       join_date: null,
       leadership_position: null,
       phone_number: null,
+      flowers_count: null,
+      likes_count: null,
     },
   ];
   return {
